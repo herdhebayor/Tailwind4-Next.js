@@ -1,0 +1,4 @@
+- [x] Add a sample bg-[url('/images/logo.svg')] class to page.js for testing
+- [x] Run npm run build to verify the error is fixed
+- [ ] If error persists, investigate further
+- [ ] Optionally create tailwind.config.js for better control
